@@ -1,0 +1,34 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    width : 100%;
+    height: 100%;
+}
+#map{
+    width: 100%;
+    height: 100%;
+}
+
+.location-marker {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.marker-icon {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.my-location {
+    background: #3498db;
+}
+
+.other-location {
+    background: #e74c3c;
+}
